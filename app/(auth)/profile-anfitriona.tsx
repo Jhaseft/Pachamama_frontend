@@ -182,7 +182,7 @@ export default function ProfileAnfitriona() {
         <TextField label="Email" value={email} keyboardType="email-address" textContentType="emailAddress" editable={false} />
         <TextField
           label="Código de referido"
-          placeholder="Ingresa el código si una creadora te refirió"
+          placeholder="Ingresa el código si un creador te refirió"
           value={referralCode}
           onChangeText={setReferralCode}
           autoCapitalize="characters"
